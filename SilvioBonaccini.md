@@ -1,0 +1,21 @@
+- spray olio
+- divisori pentole
+- 2 panni anti unto
+- spazzola detersivo
+- 2 presine gomma
+- pennello silicone
+- portacose da lavello
+- 2 feltrini rotolo
+- 2 filtri da lavandino
+- 2 filtri lavatrice
+- rotolo spugna abrasiva
+- 3 pennarelli chalk
+- 2 segnabicchieri gomma
+- palline asciugatrice plastica
+- pinze cucina
+- 3 pelapatate
+- guanto da forno
+- sotto cucchiaio
+- formina ghiacco esagoni
+- metro da sasrta
+- cono scola lavandino
