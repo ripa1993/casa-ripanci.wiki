@@ -1,0 +1,6 @@
+-Tazze Turchesi (2conf)
+-Ciotoline turchesi LIDL (2 conf)
+-Piattini dolce turchese
+-Ceppo coltelli
+-Minipimmer frullatore immersione 
+-Silicone per tartine LIDL
