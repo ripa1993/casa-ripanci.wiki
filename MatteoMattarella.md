@@ -1,0 +1,2 @@
+- pigiami lunghi S
+- pantaloni tuta lunghi S
