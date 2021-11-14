@@ -6,4 +6,5 @@
 - golf Golf S
 - maglioncino blu a righe bianche F
 - gonne
+- pantalone rosa geranio F
 
