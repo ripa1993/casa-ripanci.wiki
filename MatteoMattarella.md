@@ -5,4 +5,4 @@
 - vestito lungo estivo F
 - gonne
 - pantalone rosa geranio F
-- panta corti casa S
+- panta corti casa S e F
