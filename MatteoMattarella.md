@@ -1,3 +1,7 @@
+Dove:
+- contenitore di plastica rigida dei cinesi
+
+Cosa:
 - camicie estive S
 - magliette estive S
 - pantaloni corti S e F
