@@ -1,3 +1,6 @@
 - camicie estive S
 - magliette estive S
-- pantaloni corti S
+- pantaloni corti S e F
+- pantaloni estivi lunghi F
+- vestito lungo estivo F
+
