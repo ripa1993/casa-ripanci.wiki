@@ -6,3 +6,4 @@ Cosa:
 - canottiere F
 - magliette estive F
 - pantalone floreale estivo F
+- calzoncino corto pois F
