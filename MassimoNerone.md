@@ -7,3 +7,4 @@ Cosa:
 - magliette estive F
 - pantalone floreale estivo F
 - calzoncino corto pois F
+- camicia estiva nera fiori S
