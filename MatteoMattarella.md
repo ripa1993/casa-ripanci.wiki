@@ -4,4 +4,5 @@
 - pantaloni estivi lunghi F
 - vestito lungo estivo F
 - golf Golf S
+- maglioncino blu a righe bianche F
 
