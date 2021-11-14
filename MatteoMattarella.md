@@ -1,5 +1,5 @@
 Dove:
-- contenitore di plastica rigida dei cinesi
+- contenitore plastica trasparente rigida dei cinesi
 
 Cosa:
 - camicie estive S
