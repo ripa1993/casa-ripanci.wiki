@@ -1,2 +1,4 @@
-- 3 tazze bianche
-- 2 ciotoline giapponesi
+- tazze mix
+- ciotoline Giappo
+
+Scatola ginway
