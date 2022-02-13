@@ -1,1 +1,0 @@
-Set da bagno Robi
