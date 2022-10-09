@@ -1,2 +1,0 @@
-- piatti tognana Lidl
-- salviette indigo
