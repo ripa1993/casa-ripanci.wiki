@@ -1,3 +1,4 @@
-- pigiami corti FS
-- panta corti FS
-- vestiti estivi F
+- teli mare
+- costumi
+- gonne estive
+- scarpette da scoglio
