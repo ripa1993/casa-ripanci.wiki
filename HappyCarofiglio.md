@@ -1,5 +1,5 @@
 Cosa:
 - panta corti simone stretti
-- panta lunghi estivi franci
+- panta lunghi+corti estivi franci
 
 Scatola: ikea trasparente
