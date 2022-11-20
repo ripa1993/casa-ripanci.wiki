@@ -1,5 +1,5 @@
 Cosa:
-- pile
-- golf pesanti casa
+- pigiami corti
+- panta tuta corti
 
 Scatola: cinesi coperchio verde
