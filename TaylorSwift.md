@@ -1,7 +1,6 @@
 Cosa:
 - saldatore
 - biglietti di auguri
-- filtri ventilazione meccanica
 - ombrellini
 - memorabilia
 - protettori carte da gioco
