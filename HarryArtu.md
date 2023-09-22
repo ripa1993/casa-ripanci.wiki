@@ -1,6 +1,8 @@
 Cosa:
-- pigiami inverno simo
-- panta inverno simo
-- panta tuta lunghi simo
+- kway
+- giacca a vento
+- calze da montagna
 
 Scatola: cinesi coperchio trasparente
+
+Location: camera da letto
