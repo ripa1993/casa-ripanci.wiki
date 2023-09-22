@@ -4,6 +4,7 @@ Cosa:
 - filtri ventilazione meccanica
 - ombrellini
 - memorabilia
+- protettori carte da gioco
 
 Scatola: cinesi coperchio azzurro
 
