@@ -8,4 +8,4 @@ Cosa:
 
 Scatola: cinesi coperchio azzurro
 
-Location: camera da letto
+Location: studio
