@@ -1,7 +1,8 @@
 Cosa:
-- camicia estiva simone
-- pigiami estivi franci
-- polo simone
-- magliette estive simo + franci
+- felpe
+- pile
 
 Scatola: ikea trasparente
+
+Location: camera da letto
+ 
