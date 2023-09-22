@@ -1,5 +1,6 @@
 Cosa:
-- panta corti simone stretti
-- panta lunghi+corti estivi franci
+- camicie invernali F+S
 
 Scatola: ikea trasparente
+
+Location: camera da letto
