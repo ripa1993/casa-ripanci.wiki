@@ -1,7 +1,8 @@
-- teli mare
+Cosa:
 - costumi
-- gonne estive
-- scarpette da scoglio
+- abbigliamento da mare
+- scarpe da scoglio
 
+Scatola: cinesi rossa
 
-scatola cinesi rossa
+Location: camera da letto
