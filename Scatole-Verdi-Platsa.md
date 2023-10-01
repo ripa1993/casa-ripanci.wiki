@@ -1,4 +1,0 @@
-- cappelli, guanti
-- papillon, bretelle, cinture
-- collant
-- cover e vetri telefono
