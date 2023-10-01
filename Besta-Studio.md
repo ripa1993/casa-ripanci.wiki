@@ -3,6 +3,7 @@ Cassetto DX:
 - spille
 - planner
 - quaderni
+- qr code
 
 Cassetto Centro:
 - passaporti
