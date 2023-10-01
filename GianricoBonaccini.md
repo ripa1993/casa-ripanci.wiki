@@ -13,6 +13,7 @@ Contenuto:
 - stabilizzatore telefono
 - confezione macbook
 - silvercrest zigbee+
+- action cam
 
 Scatola: trasparente
 
