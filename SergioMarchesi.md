@@ -1,4 +1,5 @@
 Cosa:
+- magliette estive F
 
 
 Scatola: cinesi rossa
