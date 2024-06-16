@@ -1,8 +1,5 @@
 Cosa:
-- panta estivi lunghi F
-- panta corti da uscita F
-- vestiti estivi F
-- canottiere F (bordeaux, nera, verde)
+- pantaloni invernali piccoli F
 
 Scatola: trasparente Ikea
 
